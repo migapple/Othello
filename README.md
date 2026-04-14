@@ -28,7 +28,6 @@ Othello-Reversi
 
   <h2>Privacy Policy</h2>
   <p>This app does not collect any personal data.<br>
-  <a href="https://migapple.github.io">Privacy Policy</a></p>
 
   <p style="margin-top:40px;color:#aaa;font-size:13px">© Michel Garlandat</p>
 </body>
